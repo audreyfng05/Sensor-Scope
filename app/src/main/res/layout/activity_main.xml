@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="25dp"
+        android:textSize="12pt"
+        android:layout_gravity="center"
+        android:textStyle="bold"
+        android:text="SensorScope" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:paddingTop="20dp"
+        android:text="Choose a Sensor"
+        android:textStyle="bold"
+        android:textSize="14pt" />
+
+    <RadioGroup
+        android:id="@+id/sensorTypes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/accelerometerRadioBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="15sp"
+            android:text="Accelerometer" />
+
+        <RadioButton
+            android:id="@+id/gyroscopeRadioBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="15sp"
+            android:text="Gyroscope" />
+
+    </RadioGroup>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="25dp"
+            android:textStyle="bold"
+            android:textSize="9pt"
+            android:text="Sensor Information" />
+
+        <GridLayout
+            android:columnCount="2"
+            android:useDefaultMargins="true"
+            android:layout_marginTop="24dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView android:text="Status:" />
+
+            <TextView
+                android:id="@+id/statusInfo"
+                android:text="--" />
+
+            <TextView android:text="Max Range:" />
+
+            <TextView
+                android:id="@+id/maxRangeInfo"
+                android:text="--" />
+
+            <TextView android:text="Resolution:" />
+
+            <TextView
+                android:id="@+id/resolutionInfo"
+                android:text="--" />
+
+            <TextView android:text="Min Delay:" />
+
+            <TextView
+                android:id="@+id/minDelayInfo"
+                android:text="--" />
+
+        </GridLayout>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/startBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="150dp"
+        android:padding="18dp"
+        android:enabled="false"
+        android:text="Start New Session" />
+
+</LinearLayout>
