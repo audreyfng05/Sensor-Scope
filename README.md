@@ -8,6 +8,14 @@ This project was for COMP433. This Android app is for collecting and analyzing m
 - Classifies motion as LOW, MEDIUM, or HIGH using threshold-based features
 - Updates an animation to match the current motion level
 
+## Demo
+
+
+
+https://github.com/user-attachments/assets/313443fb-26a1-4e48-991e-77cdb167b2f4
+
+
+
 ## How to Run
 
 ### Prerequisites
